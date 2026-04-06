@@ -21,6 +21,7 @@
 
 如何将你的 ChatGPT 调教成一只猫娘以及关于ChatGPT的帮助，涩涩的教程在 [更多玩法](README.md#更多玩法)
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for multi-agent orchestration with Claude Code. MIT licensed.
 ## 请不要发国内无法过审的内容, 我们不想让 GFW RESET Connection!!!!
 ## 自己玩可以，发了请打码，否则依情况删改隐！！！
 
