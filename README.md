@@ -167,6 +167,7 @@
 - 侧边栏被隐藏了？
 > 访问edge://settings/sidebar,你会知道怎么做
 - 打开discover没有必应？
+- [CCHub](https://github.com/Moresl/cchub) - A desktop control panel for the Claude Code / Codex / Gemini CLI ecosystem. Manage MCP servers, config profiles, agent skills, CLAUDE.md, hooks, and workflow templates from a single Tauri app (Windows / macOS / Linux).
 > 挂魔法，然后去edge://settings/siteData，搜索bing，删除所有有关cookie，打开侧栏，登录即可
 
 ## 其他玩法有待开发中，如果你有好的想法可以提交 Issue (请使用模板)
