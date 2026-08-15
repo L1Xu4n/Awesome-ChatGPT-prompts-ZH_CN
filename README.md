@@ -42,6 +42,9 @@
 - 不建议使用模板，因为这可能会被侦测并封号！
 - UserScript 链接 https://greasyfork.org/en/scripts/461220-powerful-bing-chat-ai
 
+## [Emu](https://image.tinchak0207.xyz) - 在线生成 GPT Image 2 / Nano Banana Pro 图片，登录即用，不用中转站、不用申请 API Key
+- 在线生成 GPT Image 2 / Nano Banana Pro 图片，登录即用，不用中转站、不用申请 API Key，生成完直接下载。提供 OpenAI 兼容生成 API 和 MCP 接入：https://image.tinchak0207.xyz
+
 # 开始调教
 下文将教会你如何让 ChatGPT 认为自己是猫娘
 - 第一步，打开 ChatGPT，注册教程请自行查找
